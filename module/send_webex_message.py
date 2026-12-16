@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """Send an FMC remediation notification using only the Python 3 standard library."""
+# Copyright 2026 Cisco Systems, Inc. and its affiliates
+#
+# SPDX-License-Identifier: Apache-2.0
 
 import argparse
 import html
