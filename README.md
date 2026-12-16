@@ -206,5 +206,5 @@ and oversized messages are truncated.
 
 An actual Python 3.9.9/FMC 7.6 execution, validation against your appliance's
 `/etc/sf/remediation/module.template.xsd`, and live Webex delivery remain for
-your test. No real Webex messages were sent during local validation.
+your test. 
 
